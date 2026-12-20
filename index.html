@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kesar Pure Veg Family Restaurant, Jalgaon</title>
+<meta name="description" content="Pure veg family restaurant in Jalgaon near Icchadevi Chowk. Jain food, kebabs, unlimited thali, AC dining and banquet. Open daily 11 AM to 11 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">Kesar<small>Pure Veg</small></a>
+  <nav><a href="#menu">Menu</a><a href="#offers">Offers</a><a href="#gallery">Gallery</a><a href="#book">Book a table</a><a href="#contact">Find us</a></nav>
+  <button class="cartbtn" id="openCart" aria-label="Open order cart">Your order <span id="cartCount">0</span></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-text">
+    <p class="tag">Pure Taste. Pure Veg. Pure Happiness.</p>
+    <h1>Where Jalgaon sits down to eat together.</h1>
+    <p class="lead">Kebabs from the tandoor, Jain dishes every day, an unlimited thali in winter, and a hall that seats 90 under cane lamps.</p>
+    <div class="actions">
+      <a class="btn primary" href="#book">Book a table</a>
+      <a class="btn ghost" href="#menu">See the menu</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="arch-back"></div>
+    <img class="arch" src="hero.jpg" alt="Kesar Pure Veg Family Restaurant dining hall with pastel arches">
+    <svg class="saffron" viewBox="0 0 200 160" aria-hidden="true"><path d="M20 150C60 110 40 60 100 40" fill="none" stroke="#d6362b" stroke-width="3" stroke-linecap="round"/><path d="M50 150C90 110 90 70 130 50" fill="none" stroke="#d6362b" stroke-width="3" stroke-linecap="round"/><path d="M80 150C110 120 130 90 160 70" fill="none" stroke="#d6362b" stroke-width="3" stroke-linecap="round"/><path d="M100 60C70 30 80 0 110 10C130 20 125 45 100 60Z" fill="#f0a30a"/><path d="M130 60C120 25 150 10 170 25C180 45 155 65 130 60Z" fill="#ffc533"/></svg>
+    <svg class="badge" viewBox="0 0 120 120" aria-label="Open daily 11 AM to 11 PM"><defs><path id="c" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><circle cx="60" cy="60" r="58" fill="#f0a30a"/><text font-family="Hind,sans-serif" font-size="11.5" font-weight="600" fill="#1c1405" letter-spacing="1.4"><textPath href="#c">OPEN DAILY ✦ 11 AM TO 11 PM ✦ </textPath></text><text x="60" y="68" text-anchor="middle" font-family="Fraunces,serif" font-size="26" font-weight="800" fill="#0f2e1a">Veg</text></svg>
+  </div>
+</section>
+
+<div class="arches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<section class="about wrap">
+  <img class="arch" src="hall.jpg" alt="Dining hall with cane pendant lamps and pastel arches">
+  <div>
+    <h2>Come hungry, bring the whole family</h2>
+    <p>Every cuisine on our menu is pure vegetarian, from paneer kebabs and rich gravies to burgers, soups and noodles. Jain dishes are cooked every day, not just on request.</p>
+    <div class="facts">
+      <div class="f1"><b>Dine-in</b>AC hall for 80 to 90 guests</div>
+      <div class="f2"><b>Lounge</b>A separate space for about 30</div>
+      <div class="f3"><b>Banquet</b>Buffet for larger gatherings</div>
+      <div class="f4"><b>Takeaway</b>Delivery and no-contact delivery</div>
+    </div>
+  </div>
+</section>
+
+<section id="offers" class="wrap offers">
+  <article class="ticket t1"><h3>Happy Hours</h3><p class="big">20% off</p><p>On bills above ₹500<br>12:00 PM to 4:00 PM</p></article>
+  <article class="ticket t2"><h3>Winter Special Unlimited Thali</h3><p class="big">₹350 <span>per person</span></p><p>12:00 PM to 4:00 PM<br>Call ahead to confirm availability</p></article>
+</section>
+
+<section id="menu" class="menu">
+  <div class="wrap menu-grid">
+    <aside><img class="arch" src="starter.jpg" alt="Paneer kabab platter with green chutney"><p class="cap">Paneer kababs, straight from the tandoor</p>
+            <img class="arch" src="man.jpg" alt="manchurian with noodals"><p class="cap">manchurian and noodals </P>
+          <img class="arch" src="pizza.jpg"alt="pizza,chess pizza,all types of pizza avelabile"> </aside>
+    <div>
+      <h2>The menu</h2>
+      <p class="note">Tap Add on any dish to build an order. Prices in rupees.</p>
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <ul class="menulist" id="menuList"></ul>
+    </div>
+  </div>
+</section>
+<img class="arch" src="pizza.jpg"alt="pizza,chess pizza,all types of pizza avelabile">
+
+<section id="book" class="book">
+  <div class="wrap two">
+    <div><h2>Save your table</h2><p>Send your details and we will call to confirm. For groups above 20, please call us on 9359277307.</p></div>
+    <form id="resForm" novalidate>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Mobile number<input name="phone" required inputmode="numeric" maxlength="10" autocomplete="tel"></label>
+      <div class="row">
+        <label>Date<input type="date" name="date" id="dateInput" required></label>
+        <label>Time<input type="time" name="time" min="11:00" max="23:00" required></label>
+        <label>Guests<input type="number" name="guests" min="1" max="100" value="2" required></label>
+      </div>
+      <label>Note (optional)<textarea name="note" rows="2" placeholder="Jain food, birthday, high chair"></textarea></label>
+      <button class="btn primary" type="submit">Request table</button>
+      <p class="msg" id="resMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+<section id="gallery" class="wrap">
+  <h2>Inside Kesar</h2>
+  <div class="mosaic">
+    <img class="arch" src="menu-card.jpg" alt="Printed menu page with burgers, soups, sandwiches and noodles">
+    <img class="arch" src="people.jpg" alt="Guests dining under a curved ceiling light">
+    <img class="arch" src="hall.jpg" alt="Hall with cane lamps">
+    <img class="arch" src="interior.jpg" alt="Long dining table with plants and arched lights">
+  </div>
+</section>
+
+
+<section id="contact" class="wrap two contact">
+  <div>
+    <h2>Find us</h2>
+    <p>Sadoba Warehouse, beside Zudio, near Icchadevi Chowk, Mohammadiya Nagar, Tambapura, Jalgaon, Maharashtra 425003</p>
+    <p>Open every day, 11:00 AM to 11:00 PM</p>
+    <p><a href="tel:+919359277307">9359277307</a> or <a href="tel:+918446907021">8446907021</a></p>
+    <p><a class="btn ghost dark" href="https://www.google.com/maps/search/?api=1&query=Kesar+Pure+Veg+Family+Restaurant+Jalgaon" target="_blank" rel="noopener">Open in Google Maps</a>
+    <a class="btn ghost dark" href="https://www.instagram.com/kesar_purevegrestaurant/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
+  <iframe title="Map of Kesar Pure Veg Family Restaurant" loading="lazy" src="https://www.google.com/maps?q=Kesar+Pure+Veg+Family+Restaurant+Jalgaon&output=embed"></iframe>
+</section>
+</main>
+
+<footer><div class="arches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><img src="images/logo.jpg" alt="Kesar Pure Veg logo"><p>© <span id="yr"></span> Kesar Pure Veg Family Restaurant, Jalgaon</p></footer>
+
+<a class="wa" href="https://wa.me/919359277307?text=Hello%20Kesar%2C%20I%20want%20to%20order" target="_blank" rel="noopener">WhatsApp</a>
+
+<aside class="cart" id="cart" aria-label="Your order">
+  <div class="cart-head"><h3>Your order</h3><button id="closeCart" aria-label="Close">Close</button></div>
+  <ul id="cartItems"></ul>
+  <p class="total">Total: ₹<span id="cartTotal">0</span></p>
+  <form id="orderForm" novalidate>
+    <input name="name" placeholder="Your name" required autocomplete="name">
+    <input name="phone" placeholder="Mobile number" inputmode="numeric" maxlength="10" required autocomplete="tel">
+    <textarea name="address" rows="2" placeholder="Delivery address (leave empty for takeaway)"></textarea>
+    <button class="btn primary" type="submit">Send order on WhatsApp</button>
+    <p class="msg" id="orderMsg" role="status"></p>
+  </form>
+</aside>
+<script src="js/script.js"></script>
+</body>
+</html>
